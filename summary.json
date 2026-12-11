@@ -1,0 +1,60 @@
+{
+ "generated_utc": "2026-12-11T23:38:42+00:00",
+ "data_date": "2026-12-06",
+ "kind": "presence-grid",
+ "areas": {
+  "kinmen": {
+   "vessels": 1160,
+   "by_side": {
+    "taiwan": 62,
+    "prc": 838,
+    "other": 260
+   },
+   "hours": {
+    "taiwan": 348.0,
+    "prc": 10168.0,
+    "other": 1620.0
+   }
+  },
+  "matsu": {
+   "vessels": 680,
+   "by_side": {
+    "taiwan": 26,
+    "prc": 510,
+    "other": 144
+   },
+   "hours": {
+    "taiwan": 253.0,
+    "prc": 3127.0,
+    "other": 1076.0
+   }
+  },
+  "penghu": {
+   "vessels": 349,
+   "by_side": {
+    "taiwan": 226,
+    "prc": 5,
+    "other": 118
+   },
+   "hours": {
+    "taiwan": 1166.0,
+    "prc": 24.0,
+    "other": 315.0
+   }
+  },
+  "strait": {
+   "vessels": 19685,
+   "by_side": {
+    "taiwan": 3121,
+    "prc": 7123,
+    "other": 9441
+   },
+   "hours": {
+    "taiwan": 33973.0,
+    "prc": 81237.0,
+    "other": 80044.0
+   }
+  }
+ },
+ "source": "Global Fishing Watch, AIS vessel presence (public-global-presence:latest), CC BY-NC 4.0"
+}
